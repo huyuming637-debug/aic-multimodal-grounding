@@ -1,0 +1,32 @@
+{
+  "demo_detail": {
+    "visible": "Images/visible/demo_scene.png",
+    "infrared": "Images/infrared/demo_scene.png",
+    "depth": "Images/depth/demo_scene.png",
+    "query": "The chipped handle of the blue mug."
+  },
+  "demo_order": {
+    "visible": "Images/visible/demo_scene.png",
+    "infrared": "Images/infrared/demo_scene.png",
+    "depth": "Images/depth/demo_scene.png",
+    "query": "The fourth cup from the left."
+  },
+  "demo_thermal": {
+    "visible": "Images/visible/demo_scene.png",
+    "infrared": "Images/infrared/demo_scene.png",
+    "depth": "Images/depth/demo_scene.png",
+    "query": "The warmest mug in the infrared image."
+  },
+  "demo_named": {
+    "visible": "Images/visible/demo_scene.png",
+    "infrared": "Images/infrared/demo_scene.png",
+    "depth": "Images/depth/demo_scene.png",
+    "query": "The mug closest to the kettle."
+  },
+  "demo_camera": {
+    "visible": "Images/visible/demo_scene.png",
+    "infrared": "Images/infrared/demo_scene.png",
+    "depth": "Images/depth/demo_scene.png",
+    "query": "The mug closest to the camera."
+  }
+}
